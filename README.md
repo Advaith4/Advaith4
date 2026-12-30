@@ -30,7 +30,7 @@
     </circle>
   </g>
   <text x="50%" y="40%" text-anchor="middle" font-size="96" font-family="Poppins, sans-serif" fill="#FFFFFF" fill-opacity="0.95" font-weight="800">ADVAITH G</text>
-  <text x="50%" y="62%" text-anchor="middle" font-size="20" font-family="Inter, sans-serif" fill="#FFFFFF" fill-opacity="0.92">AI Engineer • Multi-Agent Systems • LLM Fine-Tuning • Full-Stack Development</text>
+  <text x="50%" y="62%" text-anchor="middle" font-size="20" font-family="Inter, sans-serif" fill="#FFFFFF" fill-opacity="0.92">AI/ML Software Developer • Multi-Agent Systems • LLM Fine-Tuning • Full-Stack Development</text>
 </svg>
 
 </div>
@@ -38,7 +38,7 @@
 <div align="center">
 
 <!-- Lively typing subtitle -->
-[![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=820&lines=Building+Production-Grade+AI+Systems;LLM+Fine-Tuning+%7C+Multi-Agent+Systems;Full-Stack+AI+%7C+FastAPI+%7C+PyTorch;Designing+For+Scale)](https://git.io/typing-svg)
+[![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=820&lines=Building+AI+Products+From+Plan+to+Release;LLM+Fine-Tuning+%7C+Multi-Agent+Systems;Full-Stack+AI+%7C+FastAPI+%7C+PyTorch;Designing+For+Scale)](https://git.io/typing-svg)
 
 </div>
 
@@ -46,10 +46,10 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=google-chrome&logoColor=00d4ff)](https://advaith-g.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=google-chrome&logoColor=00d4ff)](https://advaithg.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/advaith-g-771800300/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Advaith4)
-[![Contact](https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:advaith.g.dev@gmail.com)
+[![Contact](https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:advaithk703@gmail.com)
 ![Views](https://komarev.com/ghpvc/?username=Advaith4&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
 
 </div>
@@ -58,10 +58,14 @@
 
 ## 👨‍💻 About Me
 
+I'm **Advaith G**, an AI/ML software developer in Bengaluru. I build AI products from the first plan to the live release. I'm in the final year of my B.E. in Computer Science at Sri Ramakrishna Engineering College, and the first author of an [IEEE paper on predicting postpartum depression](https://doi.org/10.1109/cicn67655.2025.11368322).
+
+See my projects, or ask EDITH, my website's AI assistant, about my work: **[advaithg.in](https://advaithg.in)**
+
 ```python
 advaith = {
     "name"      : "Advaith G",
-    "location"  : "Coimbatore, India 🇮🇳",
+    "location"  : "Bengaluru, India 🇮🇳",
     "focus"     : ["LLM Fine-Tuning", "Prompt Engineering", "Explainable AI", "Multi-Agent Systems", "Full-Stack AI Apps"],
     "currently" : "Building AI that solves real problems",
     "mantra"    : "Turn ideas into working products 🚀"
@@ -115,11 +119,11 @@ advaith = {
 
 | Achievement | Detail |
 |:---:|:---|
-| 🥇 **1st Prize — L&T Edutech Hackathon** | 24-hour AI solution build at L&T EDUTECH |
-| 🥇 **1st Prize — HackHere & StartupTN** | Dual hackathon wins in AI innovation |
+| 🥇 **1st Prize — L&T Edutech Hackathon** | Hack Appsters 2025, built in 24 hours |
+| 🥇 **1st Prize — HackHere & StartupTN** | One hackathon in 2026, built in 24 hours |
 | 🥈 **2nd Prize — BITS Pilani Hyderabad Hackathon** | 20-hour AI solution build |
-| 📰 **IEEE Published Paper** | International Conference at NIT GOA |
-| ©️ **Copyright Filed** | Postpartum Depression Detection System |
+| 📰 **IEEE Published Paper** | First author, IEEE CICN 2025, Goa |
+| ©️ **Copyright Applied For** | Shanvya, a postpartum depression screening tool |
 | 🏭 **L&T Internship** | Kudankulam Nuclear Power Plant |
 
 </div>
@@ -129,14 +133,14 @@ advaith = {
 ##  Research
 
 ### IEEE Publication
-Published at International Conference, NIT Goa
+[Postpartum Depression Prediction Using Machine Learning Models with Chatbot Assistance](https://doi.org/10.1109/cicn67655.2025.11368322), IEEE CICN 2025, Goa
 
 Research Area:
 Machine Learning for Postpartum Depression Detection
 
 Achievements:
-- IEEE Publication
-- Copyright Filed
+- First author
+- Copyright applied for in 2025
 
 <hr/>
 
@@ -149,11 +153,13 @@ Achievements:
 <td width="50%">
 
 ### 🌿 SHANVYA
-**AI-Powered Postpartum Depression Detection**
+**Early Screening for Postpartum Depression**
 
-- Identifies early signs of PPD in new mothers through assessment-based analysis
-- Provides personalized counseling support based on predicted results
-- Built as a practical full-stack AI product with FastAPI backend and static web frontend
+- Helps new mothers notice postpartum depression earlier, with ten short questions
+- Shows which answers mattered, and offers a kind chat about the result
+- A screening prototype, not a medical diagnosis. Built with Python, Flask, scikit-learn and SHAP
+
+[![Website](https://img.shields.io/badge/See%20How%20It%20Works-0d1117?style=flat-square&logo=google-chrome&logoColor=00d4ff)](https://advaithg.in/work/shanvya)
 
 </td>
 <td width="50%">
@@ -164,8 +170,10 @@ Achievements:
 LLM Fine-Tuning (Mistral-7B) + Doctor Recommendation
 
 - Fine-tuned Mistral-7B for mental health
-- Doctor matching via Cosine Similarity
-- Full-stack booking & payment platform
+- Suggests three specialists who suit what the person described
+- A prototype. Won my college's Best Mini Project Award
+
+[![Website](https://img.shields.io/badge/See%20How%20It%20Works-0d1117?style=flat-square&logo=google-chrome&logoColor=00d4ff)](https://advaithg.in/work/psycare)
 
 [![GitHub](https://img.shields.io/badge/View%20Repository-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/Advaith4/PSYCARE)
 
