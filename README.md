@@ -73,14 +73,67 @@ Published at IEEE CICN 2025, Goa. The work behind it became [Shanvya](https://ad
 
 ## Skills
 
-<table>
-<tr><td><b>Languages</b></td><td>Python, TypeScript, JavaScript, SQL</td></tr>
-<tr><td><b>AI and ML</b></td><td>Generative AI, RAG, LLM fine-tuning, multi-agent systems, CrewAI, Explainable AI, PyTorch, TensorFlow, Scikit-learn</td></tr>
-<tr><td><b>Web</b></td><td>Next.js, React, FastAPI, Flask, SQLAlchemy, Tailwind CSS, REST APIs</td></tr>
-<tr><td><b>Databases</b></td><td>PostgreSQL, pgvector, MongoDB, Redis, ChromaDB</td></tr>
-<tr><td><b>DevOps and testing</b></td><td>AWS, Docker, Git, GitHub Actions, CI/CD, Playwright, Pytest, Locust</td></tr>
-<tr><td><b>Ways of working</b></td><td>Agile, Scrum, Jira, product planning, requirements analysis</td></tr>
-</table>
+<p>
+<b>Languages</b><br><br>
+<img src="assets/skills/python.png" height="36" alt="Python">
+<img src="assets/skills/typescript.png" height="36" alt="TypeScript">
+<img src="assets/skills/javascript.png" height="36" alt="JavaScript">
+<img src="assets/skills/sql.png" height="36" alt="SQL">
+</p>
+
+<p>
+<b>AI and machine learning</b><br><br>
+<img src="assets/skills/generative-ai.png" height="36" alt="Generative AI">
+<img src="assets/skills/rag.png" height="36" alt="RAG">
+<img src="assets/skills/llm-fine-tuning.png" height="36" alt="LLM fine-tuning">
+<img src="assets/skills/multi-agent-systems.png" height="36" alt="Multi-agent systems">
+<img src="assets/skills/explainable-ai.png" height="36" alt="Explainable AI">
+<img src="assets/skills/crewai.png" height="36" alt="CrewAI">
+<img src="assets/skills/pytorch.png" height="36" alt="PyTorch">
+<img src="assets/skills/tensorflow.png" height="36" alt="TensorFlow">
+<img src="assets/skills/scikit-learn.png" height="36" alt="Scikit-learn">
+</p>
+
+<p>
+<b>Web development</b><br><br>
+<img src="assets/skills/next-js.png" height="36" alt="Next.js">
+<img src="assets/skills/react.png" height="36" alt="React">
+<img src="assets/skills/fastapi.png" height="36" alt="FastAPI">
+<img src="assets/skills/flask.png" height="36" alt="Flask">
+<img src="assets/skills/tailwind-css.png" height="36" alt="Tailwind CSS">
+<img src="assets/skills/sqlalchemy.png" height="36" alt="SQLAlchemy">
+<img src="assets/skills/rest-apis.png" height="36" alt="REST APIs">
+</p>
+
+<p>
+<b>Databases</b><br><br>
+<img src="assets/skills/postgresql.png" height="36" alt="PostgreSQL">
+<img src="assets/skills/pgvector.png" height="36" alt="pgvector">
+<img src="assets/skills/mongodb.png" height="36" alt="MongoDB">
+<img src="assets/skills/redis.png" height="36" alt="Redis">
+<img src="assets/skills/chromadb.png" height="36" alt="ChromaDB">
+</p>
+
+<p>
+<b>DevOps and testing</b><br><br>
+<img src="assets/skills/aws.png" height="36" alt="AWS">
+<img src="assets/skills/docker.png" height="36" alt="Docker">
+<img src="assets/skills/git.png" height="36" alt="Git">
+<img src="assets/skills/github-actions.png" height="36" alt="GitHub Actions">
+<img src="assets/skills/ci-cd.png" height="36" alt="CI/CD">
+<img src="assets/skills/playwright.png" height="36" alt="Playwright">
+<img src="assets/skills/pytest.png" height="36" alt="Pytest">
+<img src="assets/skills/locust.png" height="36" alt="Locust">
+</p>
+
+<p>
+<b>Ways of working</b><br><br>
+<img src="assets/skills/agile.png" height="36" alt="Agile">
+<img src="assets/skills/scrum.png" height="36" alt="Scrum">
+<img src="assets/skills/jira.png" height="36" alt="Jira">
+<img src="assets/skills/product-planning.png" height="36" alt="Product planning">
+<img src="assets/skills/requirements-analysis.png" height="36" alt="Requirements analysis">
+</p>
 
 ## Awards
 
